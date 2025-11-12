@@ -1,6 +1,6 @@
 function Hero() {
   return (
-    <section className="pt-[140px] bg-[url(./hero-img.svg)] bg-no-repeat bg-[position:top_40px_right]">
+    <section className="pt-[140px] bg-[url(./hero-img.svg)] bg-no-repeat bg-[position:top_40px_right] pb-[222px]">
       <div className="container">
         {/* Hero left */}
         <div className="w-[564px] flex flex-col gap-[38px]">

@@ -16,7 +16,7 @@ function Advanced() {
   }, [lang]);
 
   return (
-    <section className="pt-[100px] bg-[#EFF1F7] min-h-screen">
+    <section className="pt-[100px] bg-[#EFF1F7] pb-[120px]">
       <div className="container mx-auto px-4">
         {/* Info parent */}
         <div className="flex flex-col items-center justify-center gap-4 pb-12 text-center">
@@ -30,7 +30,7 @@ function Advanced() {
         </div>
 
         {/* Tilni tanlash */}
-        <div className="flex justify-center mb-10 items-center gap-[5px]">
+        <div className="flex justify-center mb-[70px] items-center gap-[5px]">
           <h4 className="text-[20px] font-[700]">Language: </h4>
           <select
             value={lang}
@@ -51,7 +51,9 @@ function Advanced() {
               key={card.id}
               className="w-[350px] flex flex-col rounded-[5px] bg-[#FFFFFF] pt-[77px] relative pb-[41px] pl-[32px] pr-[32px] gap-[12px]"
             >
-              <div className="absolute w-[88px] h-[88px] bg-[#3A3054] rounded-[50%] top-[-40px] left-[25px] "></div>
+              <div className="absolute w-[88px] h-[88px] bg-[#3A3054] rounded-[50%] flex items-center justify-center top-[-40px] left-[25px] ">
+                <img src="./advanced-img.svg" alt="" />
+              </div>
               <h3 className="font-[700] text-[22px] text-[#34313D] ">
                 {card.title}
               </h3>
